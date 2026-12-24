@@ -1,6 +1,6 @@
 # Game Ping Analyzer
 
-[![Baixar para Windows](https://img.shields.io/badge/BAIXAR%20PARA%20WINDOWS-GamePingAnalyzer--Windows.zip%20(13.5%20MB)-00E5C3?style=for-the-badge&logo=windows&logoColor=050811)](https://github.com/EmanuelZl/game-ping-analyzer/releases/download/v1.0.0/GamePingAnalyzer-Windows.zip)
+[![Baixar para Windows](https://img.shields.io/badge/BAIXAR%20PARA%20WINDOWS-GamePingAnalyzer--Windows.zip%20(13.5%20MB)-2EA043?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/EmanuelZl/game-ping-analyzer/releases/download/v1.0.0/GamePingAnalyzer-Windows.zip)
 
 > **Download rápido (não precisa instalar):** clique no botão verde acima para baixar **`GamePingAnalyzer-Windows.zip`**, extraia a pasta e abra **`GamePingAnalyzer.exe`**.
 
@@ -68,9 +68,11 @@ flutter build apk --release
 
 ---
 
-## Apoie o Projeto (Doação via Pix)
+## Doação / Apoie o Projeto (Pix)
 
-Se este aplicativo ajudou a melhorar o seu ping, você pode apoiar o desenvolvimento via **Pix**:
+![Pix](https://img.shields.io/badge/DOA%C3%87%C3%83O-PIX-2EA043?style=for-the-badge)
+
+Se este aplicativo ajudou a melhorar o seu ping, você pode apoiar o desenvolvimento copiando a chave **Pix** abaixo:
 
 ```text
 f39d8a4a-5bc6-401a-90d7-753fb3c993ef
