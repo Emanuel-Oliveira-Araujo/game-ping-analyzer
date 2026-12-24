@@ -1,6 +1,6 @@
 # Game Ping Analyzer
 
-[![Baixar para Windows](https://img.shields.io/badge/BAIXAR%20PARA%20WINDOWS-GamePingAnalyzer--Windows.zip%20(13.5%20MB)-2EA043?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/EmanuelZl/game-ping-analyzer/releases/download/v1.0.0/GamePingAnalyzer-Windows.zip)
+[![Baixar para Windows](https://img.shields.io/badge/BAIXAR%20PARA%20WINDOWS-GamePingAnalyzer--Windows.zip%20(13.5%20MB)-2EA043?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Emanuel-Oliveira-Araujo/game-ping-analyzer/releases/download/v1.0.0/GamePingAnalyzer-Windows.zip)
 
 > **Download rápido (não precisa instalar):** clique no botão verde acima para baixar **`GamePingAnalyzer-Windows.zip`**, extraia a pasta e abra **`GamePingAnalyzer.exe`**.
 
