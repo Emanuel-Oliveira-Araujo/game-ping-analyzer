@@ -1,5 +1,9 @@
 # Game Ping Analyzer
 
+[![Baixar para Windows](https://img.shields.io/badge/BAIXAR%20PARA%20WINDOWS-GamePingAnalyzer--Windows.zip%20(13.5%20MB)-00E5C3?style=for-the-badge&logo=windows&logoColor=050811)](https://github.com/EmanuelZl/game-ping-analyzer/releases/download/v1.0.0/GamePingAnalyzer-Windows.zip)
+
+> **Download rápido (não precisa instalar):** clique no botão verde acima para baixar **`GamePingAnalyzer-Windows.zip`**, extraia a pasta e abra **`GamePingAnalyzer.exe`**.
+
 Aplicativo multiplataforma em **Flutter** (Windows, Android e iOS) com visual futurista **Bento Neon**, desenvolvido para medir ping real, jitter, perda de pacotes, analisar rotas e otimizar a conexão para jogos online.
 
 ---
